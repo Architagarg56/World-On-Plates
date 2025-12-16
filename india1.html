@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore India</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom right, #ffcc80, #ffab91);
+            text-align: center;
+            padding-bottom: 50px;
+        }
+
+        /* BACK TO HOME BUTTON */
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: #5d4037;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 10px;
+            font-weight: bold;
+            text-decoration: none;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+            transition: 0.3s;
+            z-index: 999;
+        }
+
+        .back-btn:hover {
+            background: #3e2723;
+            transform: scale(1.07);
+        }
+
+        h1 {
+            margin-top: 80px;
+            color: #4e342e;
+            font-size: 50px;
+            text-shadow: 2px 2px #ffe0b2;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            width: 320px;
+            background: #ffffffcc;
+            border-radius: 20px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+            padding: 20px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            animation: fadeIn 1s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.07);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            border-radius: 15px;
+            object-fit: cover;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BACK TO HOME BUTTON -->
+    <a href="index1.html" class="back-btn">⬅ Back to Home</a>
+
+    <h1>Flavours of India</h1>
+
+    <div class="container">
+
+        <!-- Punjab -->
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.RyYPnVO98kIHVqxq1TvgewHaFj?w=267&h=201&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Punjab - Amritsari Kulcha">
+            <h2>Punjab – Amritsari Kulcha</h2>
+            <p>Stuffed, crispy, buttery kulchas served with chole. A trademark Punjabi delight.</p>
+        </div>
+
+        <!-- Rajasthan -->
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.cH0qcllXjAdJBGok8bWXIwHaHa?w=173&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Rajasthan - Dal Baati Churma">
+            <h2>Rajasthan – Dal Baati Churma</h2>
+            <p>A royal dish of baked baati, rich dal, and sweet churma. Rajasthan’s pride.</p>
+        </div>
+
+        <!-- Gujarat -->
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.D7tA_wmrcpNtgK7PqXFmQAHaEh?w=275&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Gujarat - Gujarati Thali">
+            <h2>Gujarat – Gujarati Thali</h2>
+            <p>A wholesome traditional thali with sweet, spicy and tangy Gujarati flavors.</p>
+        </div>
+
+        <!-- West Bengal -->
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.d4Wby8TCekTpJgQqtOIKZAHaHa?w=183&h=183&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="West Bengal - Fish Curry">
+            <h2>West Bengal – Fish Curry</h2>
+            <p>A classic Bengali-style fish curry prepared with mustard and spices.</p>
+        </div>
+
+        <!-- Maharashtra -->
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OSK.HERO-O8TU948uJpVSFgpETdWwIGcFhXve1PHtLxS3S2hS2s?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Maharashtra - Vada Pav">
+            <h2>Maharashtra – Vada Pav</h2>
+            <p>Mumbai’s famous spicy potato vada sandwiched in pav with chutneys.</p>
+        </div>
+
+        <!-- Tamil Nadu -->
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.tfFwdDq4jGPEiBZYh7n9EgHaEK?w=282&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Tamil Nadu - Dosa">
+            <h2>Tamil Nadu – Masala Dosa</h2>
+            <p>Thin crispy dosa stuffed with masala, served with chutney & sambar.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

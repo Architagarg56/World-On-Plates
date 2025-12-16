@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore China</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom right, #ffc7e3, #ff9dd9);
+        text-align: center;
+        padding-bottom: 80px;
+    }
+
+    h1 {
+        margin-top: 30px;
+        color: #d40055;
+        font-size: 50px;
+        text-shadow: 2px 2px 8px #ffe1f0;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-top: 40px;
+    }
+
+    .card {
+        width: 320px;
+        background: #ffffffcc;
+        border-radius: 20px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        padding: 20px;
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+        animation: fadeIn 1s ease;
+    }
+
+    .card:hover {
+        transform: scale(1.07);
+        box-shadow: 0 10px 25px rgba(255,0,145,0.6);
+    }
+
+    .card img {
+        width: 100%;
+        height: 210px;
+        border-radius: 15px;
+        object-fit: cover;
+    }
+
+    /* Back Button */
+    .back-btn {
+        display: inline-block;
+        margin-top: 40px;
+        padding: 14px 30px;
+        background: #ff0077;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 12px;
+        text-decoration: none;
+        box-shadow: 0 5px 12px rgba(255,0,100,0.4);
+        transition: 0.3s;
+    }
+
+    .back-btn:hover {
+        background: #c4005f;
+        transform: scale(1.08);
+        box-shadow: 0 8px 20px rgba(255,0,120,0.6);
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+
+<body>
+    
+<h1>Flavours of China</h1>
+
+<div class="container">
+
+    <!-- Dumplings -->
+    <div class="card">
+        <img src="https://superjuicydumpling.com/images/gallery/home/img06.jpg" alt="Dumplings">
+        <h2>Beijing – Dumplings</h2>
+        <p>Soft and juicy wheat dumplings filled with pork and veggies.</p>
+    </div>
+
+    <!-- Chow Mein -->
+    <div class="card">
+        <img src="https://woonheng.com/wp-content/uploads/2021/03/Cantonese-Soy-Sauce-Fried-Noodle.jpg" alt="Chow Mein">
+        <h2>Guangdong – Chow Mein</h2>
+        <p>Golden fried noodles tossed with veggies and soy sauce.</p>
+    </div>
+
+    <!-- Mapo Tofu -->
+    <div class="card">
+        <img src="https://i.pinimg.com/originals/0c/ea/3e/0cea3e13a286aa7d2bc799bcf9d0dcc2.jpg" alt="Mapo Tofu">
+        <h2>Sichuan – Mapo Tofu</h2>
+        <p>Silky tofu in spicy Sichuan peppercorn sauce.</p>
+    </div>
+
+    <!-- Hot Pot -->
+    <div class="card">
+        <img src="https://img.freepik.com/premium-photo/3d-rendered-steaming-bowl-spicy-korean-hot-pot_1066261-40630.jpg?w=2000" alt="Hot Pot">
+        <h2>Chongqing – Hot Pot</h2>
+        <p>Fiery broth with sliced beef, tofu, mushrooms and greens.</p>
+    </div>
+
+    <!-- Spring Rolls -->
+    <div class="card">
+        <img src="https://as1.ftcdn.net/v2/jpg/09/36/33/72/1000_F_936337270_VmnyLb5X2gCsbP3wotdxC664ugWceOAO.jpg" alt="Spring Rolls">
+        <h2>Shanghai – Spring Rolls</h2>
+        <p>Crispy golden rolls stuffed with seasoned vegetables.</p>
+    </div>
+
+    <!-- Peking Duck -->
+    <div class="card">
+        <img src="https://c8.alamy.com/comp/MB164B/sliced-peking-duck-served-with-fresh-cucumber-green-onions-cilantro-and-roasted-wheaten-chinese-pancakes-with-hoysin-sauce-on-black-wooden-backgroun-MB164B.jpg" alt="Peking Duck">
+        <h2>Beijing – Peking Duck</h2>
+        <p>Roasted duck with crisp skin, served with pancakes.</p>
+    </div>
+
+</div>
+
+<!-- Back Button -->
+<a href="index1.html" class="back-btn">⬅ Back to Home</a>
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World on a Plate</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #fff0f6;
+            scroll-behavior: smooth;
+        }
+
+        nav {
+            background: linear-gradient(to right, #ff4fad, #ff8dcf);
+        }
+        nav a {
+            color: white !important;
+            font-weight: 600;
+        }
+        nav a:hover { color: yellow !important; }
+
+        section {
+            padding: 80px 0;
+        }
+
+        #home {
+            background: url('https://thumbs.dreamstime.com/b/world-food-safety-day-background-space-text-design-minimalistic-background-concept-world-food-safety-day-featuring-334909836.jpg') no-repeat center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            color: white;
+            text-shadow: 2px 2px 8px black;
+        }
+
+        .fade-in {
+            animation: fade 1.5s ease-in-out;
+        }
+        @keyframes fade {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes zoomPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1); }
+        }
+        .food-img, .collage-img {
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+            animation: zoomPulse 3s ease-in-out infinite;
+        }
+
+        .collage {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .collage-img {
+            width: 250px;
+            height: 180px;
+            object-fit: cover;
+            transition: 0.6s ease-in-out;
+        }
+
+        .collage-img:hover {
+            transform: scale(1.15) rotate(3deg);
+            box-shadow: 0px 10px 25px rgba(255, 0, 140, 0.6);
+            border-radius: 20px;
+        }
+
+        .country-box {
+            text-align: center;
+            width: 250px;
+        }
+        .country-name {
+            margin-top: 10px;
+            font-weight: 600;
+            background: #ff4fad;
+            color: white;
+            padding: 6px 10px;
+            border-radius: 10px;
+            font-size: 16px;
+            box-shadow: 0px 4px 10px rgba(255, 0, 140, 0.4);
+            animation: fade 1.5s ease-in-out;
+        }
+
+        .btn-custom {
+            background: #ff4fad;
+            color: white;
+            border-radius: 25px;
+            padding: 10px 20px;
+            transition: .3s;
+        }
+        .btn-custom:hover {
+            transform: scale(1.1);
+            background: #ff1c87;
+        }
+
+        .search-box {
+            display: none; /* hide search since no JS */
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-white">World on a Plate</a>
+
+        <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#india">India</a></li>
+                <li class="nav-item"><a class="nav-link" href="#japan">Japan</a></li>
+                <li class="nav-item"><a class="nav-link" href="#korea">Korea</a></li>
+                <li class="nav-item"><a class="nav-link" href="#china">China</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HOME SECTION -->
+<header id="home" class="fade-in">
+    <div class="container">
+        <h1 class="display-3 fw-bold">Global Bites Journey</h1>
+        <p class="lead">Explore the traditional and famous dishes from around the world.</p>
+        <a href="#india" class="btn btn-custom mt-3">Start Exploring</a>
+
+        <!-- COLLAGE WITH 4 HTML LINKS -->
+        <div class="collage">
+
+            <div class="country-box">
+                <a href="india1.html">
+                    <img src="https://www.kayak.co.uk/news/wp-content/uploads/sites/5/2022/10/THEME_FOOD_INDIAN-CUISINE-GettyImages-526749337-1.jpg" class="collage-img">
+                </a>
+                <p class="country-name">India</p>
+            </div>
+
+            <div class="country-box">
+                <a href="china.html">
+                    <img src="https://img.freepik.com/premium-photo/cantonese-dim-sum_765582-16629.jpg" class="collage-img">
+                </a>
+                <p class="country-name">China</p>
+            </div>
+
+            <div class="country-box">
+                <a href="japan1.html">
+                    <img src="https://img.freepik.com/premium-photo/high-angle-view-japanese-food-tray_1230717-211009.jpg" class="collage-img">
+                </a>
+                <p class="country-name">Japan</p>
+            </div>
+
+            <div class="country-box">
+                <a href="korea.html">
+                    <img src="https://theplanetd.com/images/South-Korean-Food-bibimbap.jpg" class="collage-img">
+                </a>
+                <p class="country-name">Korea</p>
+            </div>
+
+        </div>
+    </div>
+</header>
+
+<!-- REST SECTIONS (unchanged) -->
+<section id="india">
+    <div class="container fade-in">
+        <h2 class="text-center fw-bold mb-4">Indian Food</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-3">
+                <img src="https://indiasupermarkt.ch/wp-content/uploads/2022/06/pexels-saveurs-secretes-5560763-scaled-e1655653013319.jpg" class="img-fluid food-img">
+            </div>
+            <div class="col-md-6">
+                <h4>Popular Dishes:</h4>
+                <p>Butter Chicken, Biryani, Dosa, Paneer Tikka, Chole Bhature.</p>
+                <p>Indian food is known for its rich spices, flavor, and variety.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="japan">
+    <div class="container fade-in">
+        <h2 class="text-center fw-bold mb-4"> Japanese Food</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-3">
+                <img src="https://uniquejpn.tokyo/wp-content/uploads/2019/05/10071842_59d8a16906d90-1-940x940.jpg" class="img-fluid food-img">
+            </div>
+            <div class="col-md-6">
+                <h4>Popular Dishes:</h4>
+                <p>Sushi, Ramen, Tempura, Takoyaki, Bento Boxes.</p>
+                <p>Japanese food focuses on freshness, balance, and beautiful presentation.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="korea" style="background:#f0faff;">
+    <div class="container fade-in">
+        <h2 class="text-center fw-bold mb-4"> Korean Food</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-3">
+                <img src="https://kollectionk.com/wp-content/uploads/2023/10/korean-food-table.jpg" class="img-fluid food-img">
+            </div>
+            <div class="col-md-6">
+                <h4>Popular Dishes:</h4>
+                <p>Kimchi, Bibimbap, Korean BBQ, Tteokbokki, Gimbap.</p>
+                <p>Korean cuisine is famous for spicy, tangy, and flavorful dishes.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="china">
+    <div class="container fade-in">
+        <h2 class="text-center fw-bold mb-4">Chinese Food</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-3">
+                <img src="https://izzycooking.com/wp-content/uploads/2023/09/Asian-Desserts-collage.jpg" class="img-fluid food-img">
+            </div>
+            <div class="col-md-6">
+                <h4>Popular Dishes:</h4>
+                <p>Noodles, Dumplings, Fried Rice, Peking Duck, Sweet & Sour Chicken.</p>
+                <p>China offers one of the richest food cultures in the world.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
